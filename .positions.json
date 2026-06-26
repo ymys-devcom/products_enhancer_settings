@@ -1,0 +1,423 @@
+{
+  "breadcrumbs1": {
+    "row": 0.8,
+    "height": 0.6,
+    "width": 12
+  },
+  "button1": {
+    "type": "stack",
+    "container": "group2",
+    "subcontainer": "3626a",
+    "row": 7.4,
+    "col": 11,
+    "height": 0.8,
+    "width": 1,
+    "stackPosition": {
+      "object": {
+        "ordinal": 1,
+        "widthType": "fixed",
+        "width": 100,
+        "height": 40
+      }
+    }
+  },
+  "button2": {
+    "container": "container6",
+    "rowGroup": "header",
+    "col": 10,
+    "height": 1,
+    "width": 2
+  },
+  "button3": {
+    "rowGroup": "footer",
+    "subcontainer": "modalSite",
+    "col": 6,
+    "height": 1
+  },
+  "button4": {
+    "rowGroup": "footer",
+    "subcontainer": "modalUnsavedPrompt",
+    "col": 6,
+    "height": 1
+  },
+  "buttonAdd": {
+    "rowGroup": "footer",
+    "subcontainer": "modalSite",
+    "col": 3,
+    "height": 1
+  },
+  "buttonAdd2": {
+    "rowGroup": "footer",
+    "subcontainer": "modalUnsavedPrompt",
+    "col": 3,
+    "height": 1
+  },
+  "buttonGroup1": {
+    "container": "container5",
+    "subcontainer": "320e0",
+    "col": 11,
+    "height": 1,
+    "width": 1
+  },
+  "buttonSaveSearchPrompt": {
+    "type": "stack",
+    "container": "group1",
+    "subcontainer": "3626a",
+    "row": 17.2,
+    "height": 1,
+    "width": 1,
+    "stackPosition": {
+      "object": {
+        "ordinal": 3,
+        "widthType": "fixed",
+        "width": 148,
+        "height": 40
+      }
+    }
+  },
+  "checkboxEnabled": {
+    "type": "stack",
+    "container": "group1",
+    "subcontainer": "3626a",
+    "row": 5,
+    "col": 4,
+    "height": 0.6,
+    "stackPosition": {
+      "object": {
+        "ordinal": 2,
+        "widthType": "fixed",
+        "width": 300,
+        "height": 24
+      }
+    }
+  },
+  "checkboxShowConfigured": {
+    "container": "container7",
+    "subcontainer": "a8f4e",
+    "row": 0.8,
+    "col": 2,
+    "height": 0.6,
+    "width": 2,
+    "stackPosition": {
+      "object": {
+        "ordinal": 3,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "container4": {
+    "container": "tabbedContainer1",
+    "subcontainer": "a767c",
+    "height": 1,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "container5": {
+    "container": "listSites",
+    "height": 1,
+    "width": 12
+  },
+  "container6": {
+    "container": "tabbedContainer1",
+    "subcontainer": "b8b17",
+    "height": 1,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 2,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "container7": {
+    "container": "tabbedContainer1",
+    "subcontainer": "4c201",
+    "height": 0.2,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 1,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "containerTitle3": {
+    "type": "stack",
+    "container": "group2",
+    "subcontainer": "3626a",
+    "row": 7.4,
+    "height": 0.6,
+    "width": 10,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fill",
+        "width": 1000,
+        "height": 24
+      }
+    }
+  },
+  "containerTitle4": {
+    "type": "stack",
+    "container": "container4",
+    "rowGroup": "header",
+    "height": 0.6,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fixed",
+        "width": 693,
+        "height": 24
+      }
+    }
+  },
+  "containerTitle5": {
+    "container": "container5",
+    "rowGroup": "header",
+    "height": 0.6,
+    "width": 12
+  },
+  "containerTitle6": {
+    "container": "container6",
+    "rowGroup": "header",
+    "height": 1,
+    "width": 10
+  },
+  "containerTitle7": {
+    "container": "container7",
+    "rowGroup": "header",
+    "height": 0.6,
+    "width": 12
+  },
+  "group1": {
+    "container": "container7",
+    "subcontainer": "a8f4e",
+    "col": 4,
+    "height": 1,
+    "width": 8,
+    "stackPosition": {
+      "object": {
+        "ordinal": 1,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "group2": {
+    "row": 3.6,
+    "height": 3.8,
+    "width": 12
+  },
+  "link1": {
+    "row": 8.8,
+    "height": 0.6,
+    "width": 2
+  },
+  "link2": {
+    "container": "container5",
+    "subcontainer": "320e0",
+    "row": 0.2,
+    "height": 0.6,
+    "width": 10
+  },
+  "listCategories": {
+    "container": "container7",
+    "subcontainer": "a8f4e",
+    "row": 1.4,
+    "height": 14.2,
+    "width": 4,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "listSites": {
+    "container": "container6",
+    "subcontainer": "bf3a3",
+    "height": 1,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "mainmenu1": {
+    "height": 0.4,
+    "width": 12
+  },
+  "modalCloseButton2": {
+    "rowGroup": "header",
+    "subcontainer": "modalSite",
+    "col": 9,
+    "height": 1
+  },
+  "modalCloseButton3": {
+    "rowGroup": "header",
+    "subcontainer": "modalUnsavedPrompt",
+    "col": 9,
+    "height": 1
+  },
+  "modalTitle2": {
+    "rowGroup": "header",
+    "subcontainer": "modalSite",
+    "height": 0.6,
+    "width": 9
+  },
+  "modalTitle3": {
+    "rowGroup": "header",
+    "subcontainer": "modalUnsavedPrompt",
+    "height": 0.6,
+    "width": 9
+  },
+  "spacer1": {
+    "row": 0.4,
+    "height": 0.4,
+    "width": 12
+  },
+  "spacer2": {
+    "row": 3,
+    "height": 0.6,
+    "width": 12
+  },
+  "spacer3": {
+    "row": 7.4,
+    "height": 0.4,
+    "width": 12
+  },
+  "tabbedContainer1": {
+    "row": 7.8,
+    "height": 1,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "tabs1": {
+    "container": "tabbedContainer1",
+    "rowGroup": "header",
+    "height": 0.8,
+    "width": 12
+  },
+  "text1": {
+    "subcontainer": "modalUnsavedPrompt",
+    "row": 0.6,
+    "height": 0.6,
+    "width": 12
+  },
+  "text2": {
+    "subcontainer": "modalUnsavedPrompt",
+    "height": 0.6
+  },
+  "textCategorySearch": {
+    "container": "container7",
+    "subcontainer": "a8f4e",
+    "height": 0.2,
+    "width": 2,
+    "stackPosition": {
+      "object": {
+        "ordinal": 2,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "textCombine": {
+    "type": "stack",
+    "container": "container4",
+    "subcontainer": "3bf67",
+    "row": 19.6,
+    "height": 1,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 1,
+        "widthType": "fill",
+        "width": 874,
+        "height": 176
+      }
+    }
+  },
+  "textSearchPrompt": {
+    "type": "stack",
+    "container": "group1",
+    "subcontainer": "3626a",
+    "row": 3.8,
+    "col": 4,
+    "height": 1,
+    "width": 8,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fill",
+        "width": 800,
+        "height": 40
+      }
+    }
+  },
+  "textSite": {
+    "type": "stack",
+    "container": "container4",
+    "subcontainer": "3bf67",
+    "height": 1,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fill",
+        "width": 874,
+        "height": 368
+      }
+    }
+  },
+  "textUserMessageTemplate": {
+    "type": "stack",
+    "container": "group1",
+    "subcontainer": "3626a",
+    "row": 4.8,
+    "col": 4,
+    "height": 0.2,
+    "width": 8,
+    "stackPosition": {
+      "object": {
+        "ordinal": 1,
+        "widthType": "fill",
+        "width": 800,
+        "height": 8
+      }
+    }
+  },
+  "urlValue": {
+    "subcontainer": "modalSite",
+    "height": 0.2,
+    "width": 12
+  }
+}

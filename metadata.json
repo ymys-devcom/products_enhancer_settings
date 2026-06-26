@@ -1,0 +1,114 @@
+{
+  "toolscriptVersion": "1.0.0",
+  "version": "43.0.9",
+  "pageUuid": "aaa9c502-b713-11ef-a94c-f3817730eae6",
+  "appTemplate": {
+    "mobileAppSettings": {
+      "object": {
+        "mobileOfflineModeEnabled": false,
+        "mobileOfflineModeDelaySync": false,
+        "displaySetting": {
+          "object": {
+            "landscapeMode": false,
+            "tabletMode": false
+          }
+        }
+      }
+    },
+    "appMaxWidth": "1560px",
+    "inAppRetoolPillAppearance": "HIDE_MENU",
+    "experimentalFeatures": {
+      "object": {
+        "sourceControlTemplateDehydration": false
+      }
+    },
+    "pageCodeFolders": {
+      "object": {
+        "queryStats": {
+          "array": []
+        },
+        "query_stats": {
+          "array": []
+        },
+        "queryGAStats": {
+          "array": []
+        },
+        "csvdata": {
+          "array": []
+        },
+        "query_process": {
+          "array": []
+        },
+        "prompt1": {
+          "array": []
+        },
+        "prompt2": {
+          "array": []
+        },
+        "queryPromptSite": {
+          "array": []
+        },
+        "queryPromptCombine": {
+          "array": []
+        },
+        "promptSite": {
+          "array": []
+        },
+        "promptCombine": {
+          "array": []
+        },
+        "textSite": {
+          "array": []
+        },
+        "textCombine": {
+          "array": []
+        },
+        "querySiteUpdate": {
+          "array": []
+        },
+        "queryCombineGet": {
+          "array": []
+        },
+        "querySiteGet": {
+          "array": []
+        },
+        "queryCombineUpdate": {
+          "array": []
+        },
+        "updateSuccess": {
+          "array": []
+        },
+        "modalSite": {
+          "array": []
+        },
+        "querySuppressGet": {
+          "array": []
+        },
+        "supressSites": {
+          "array": []
+        },
+        "suppressSite": {
+          "array": []
+        },
+        "querySuppressAdd": {
+          "array": []
+        },
+        "suppress_add": {
+          "array": []
+        },
+        "querySuppressDelete": {
+          "array": []
+        }
+      }
+    },
+    "notificationsSettings": {
+      "object": {
+        "globalQueryShowFailureToast": true,
+        "globalQueryShowSuccessToast": false,
+        "globalQueryToastDuration": 4.5
+      }
+    },
+    "isFetching": true,
+    "version": "3.334.0"
+  }
+}
